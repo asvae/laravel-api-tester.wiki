@@ -10,7 +10,7 @@ Api-tester is a tool for Laravel developers, big and small.
 ## How it works?
 It employs default Laravel router to get the list of routes and show them to you. To allow that sweet route recognition we use middleware that listens to `RouteMatched` event.
 
-##Что мне делать, если я использую нестандартную маршрутизацию?
+## I don't use vanilla Laravel routing. Any advice?
 Api-tester partially supports DingoApi and support becomes better with time.
 
 ## There is an app called Postman. Does exactly the same. What's your point here?
