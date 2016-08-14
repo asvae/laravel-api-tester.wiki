@@ -17,4 +17,4 @@ Api-tester partially supports DingoApi and support becomes better with time.
 We have our reasons:
 - For Postman collaboration is not free.
 - Postman has no idea about your app's routes.
-- Libraries are fun to write. [Try](https://github.com/asvae/laravel-api-tester/fork) and see. :)
+- Libraries are fun to write. [Try and see](https://github.com/asvae/laravel-api-tester/fork). :)
