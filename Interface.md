@@ -8,11 +8,11 @@ It searches through all lists in app, be it routes, requests or history. Search 
 
 #### Routes list
 
-Surely the main thing in app. Displays every unfiltered route in your application. It also hightlights "bad" routes who miss method or controller. By clicking on method name (like [GET]) you can instantly send request, clicking on name makes route awailable for editing. If request you're working with has appropriate route — it will be highlighted in the routes list.
+Surely the main thing in app. Displays every unfiltered route in your application. It also hightlights "bad" routes who miss method or controller. By clicking on method name (like [GET]) you can instantly send request, clicking on name makes route available for editing. If request you're working with has an appropriate route — it will be highlighted in the routes list.
 
 #### Requests list
 
-As you can save routes they require a place to reside. In this list you can, similarly to routes list, send requests, set request for editing and also delete requests.
+You can save routes and no wonder they require a place to reside. In this list you can, similarly to routes list, send requests, set request for editing and also delete requests.
 
 #### History
 
