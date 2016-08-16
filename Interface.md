@@ -12,11 +12,11 @@ Surely the main thing in app. Displays every unfiltered route in your applicatio
 
 #### Requests list
 
-As you can save routes they require a place to reside. In this list you can similarly to routes list send requests, set request for editing but also delete requests.
+As you can save routes they require a place to reside. In this list you can, similarly to routes list, send requests, set request for editing and also delete requests.
 
 #### History
 
-History just saves all your sent requests. You can clear it in case there's too many.
+History just saves all your sent requests. You can clear it to prevent overflow.
 
 ### Right side
 
@@ -24,12 +24,12 @@ History just saves all your sent requests. You can clear it in case there's too 
 
 #### Action panel
 
-Here you can edit some of request's parameters, namely: method and route. You also have an assortment of buttons, which send, save and copy current request. If you worked with Postman, that part might look familiar for you because we ~~stole design~~ took inspiration from that piece of software.
+Here you can edit some of request's parameters, namely: method and route. You also have an assortment of buttons, which send, save and copy current request. If you worked with Postman, the panel might look familiar for you. That's because we ~~stole design~~ took inspiration from that piece of software.
 
 #### Request editor
 
-We have three subpanels here: **Data**, **Headers** and **Info**. **Data** contains json editor. "Headers" block, sure enough, manages headers. And **Info** shows route related information, like middlewares, controller etc.
+We have three subpanels here: **Data**, **Headers** and **Info**. **Data** contains json editor. **Headers** block, sure enough, manages headers. And **Info** shows route related information, like middlewares, controller etc.
 
 #### Response viewer
 
-After you've sent request you may easilly glance over response presented, as well, in three panels: **Data** shows raw response, **Headers** are self-explainatory, and **Preview** displays result in either JSONViever or iframe, depending on response format.
+After you've sent request you may easily glance over response, presented, as well, in three panels: **Data** shows raw response, **Headers** are self-explanatory, and **Preview** displays result in either JSONViever or iframe, depending on response format.
