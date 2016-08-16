@@ -4,7 +4,7 @@
 
 #### Search panel
 
-It searches through all lists in app, be it routes, requests or history. Search takes in route, controller, request, and method name. Search is case insensitive by the way.
+It searches through all lists in app, be it routes, requests or history. Search takes a look in route, controller, request, and method name. It's case insensitive.
 
 #### Routes list
 
