@@ -14,7 +14,7 @@ It employs default Laravel router to get the list of routes and show them to you
 Api-tester partially supports DingoApi and support becomes better with time.
 
 ### Got any timeline?
-Lately we crafted a whole lot of features into package. That made 2.0 version. Now we will focus on stability and maintainability. Meaning tests, refactoring and some more tests. Not fun but so necessary.
+Lately we crafted a whole lot of features into package. That made 2.0 version. Now we will focus on stability and maintainability. Meaning tests, refactoring and some more tests. Not fun but oh so necessary.
 
 ### There is an app called Postman. Does exactly the same. What's your point here?
 We have our reasons:
