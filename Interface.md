@@ -1,6 +1,6 @@
-![Full interface](http://i.imgur.com/QoHR8K0.png)
-
 ### Left side
+
+![Left side](http://i.imgur.com/LjcIbd5.png)
 
 #### Search panel
 
@@ -19,6 +19,8 @@ As you can save routes they require a place to reside. In this list you can simi
 History just saves all your sent requests. You can clear it in case there's too many.
 
 ### Right side
+
+![Right side](http://i.imgur.com/SuurrjY.png)
 
 #### Action panel
 
