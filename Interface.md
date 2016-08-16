@@ -1,6 +1,6 @@
 ### Left side
 
-![Left side](http://i.imgur.com/LjcIbd5.png)
+![Left side](http://i.imgur.com/7Pb7ee5.png)
 
 #### Search panel
 
