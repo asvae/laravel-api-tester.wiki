@@ -1,8 +1,8 @@
 ### Left side
 
-![Left side](http://i.imgur.com/7Pb7ee5.png)
+![Left side](http://i.imgur.com/LCyHMuy.png)
 
-#### Search panel
+#### Search
 
 It searches through all lists in app, be it routes, requests or history. Search takes a look in route, controller, request, and method name. It's case insensitive.
 
@@ -20,15 +20,21 @@ History just saves all your sent requests. You can clear it to prevent overflow.
 
 ### Right side
 
-![Right side](http://i.imgur.com/SuurrjY.png)
+![Right side](http://i.imgur.com/ke7X8Nk.png)
 
 #### Action panel
+
+![Action panel](http://i.imgur.com/yD8BDvH.png)
 
 Here you can edit some of request's parameters, namely: method and route. You also have an assortment of buttons, which send, save and copy current request. If you worked with Postman, the panel might look familiar for you. That's because we ~~stole design~~ took inspiration from that piece of software.
 
 #### Request editor
 
-We have three subpanels here: **Data**, **Headers** and **Info**. **Data** contains json editor. **Headers** block, sure enough, manages headers. And **Info** shows route related information, like middlewares, controller etc.
+We have three subpanels here: **Data**, **Headers**. **Data** contains json editor. **Headers** block, sure enough, manages headers. 
+
+#### Info
+
+And **Info** shows route related information, like middlewares and controller. It will also warn you if route is missing.
 
 #### Response viewer
 
